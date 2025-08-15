@@ -1,0 +1,21 @@
+# Text-to-Speech API Configuration
+# Copy this content to a new .env file and fill in your actual API keys
+
+# Google Cloud Text-to-Speech (Recommended - Best Value)
+REACT_APP_GOOGLE_CLOUD_API_KEY=your_google_cloud_api_key_here
+
+# Microsoft Azure Speech Services (Alternative)
+REACT_APP_AZURE_SPEECH_KEY=your_azure_speech_key_here
+REACT_APP_AZURE_SPEECH_REGION=eastus
+
+# TTS Provider Selection
+REACT_APP_TTS_PROVIDER=google
+
+# Default Language
+REACT_APP_TTS_DEFAULT_LANGUAGE=Hindi
+
+# Language Detection
+REACT_APP_TTS_AUTO_DETECT=true
+
+# Note: Replace 'your_google_cloud_api_key_here' with your actual Google Cloud API key
+# Get it from: https://console.cloud.google.com/apis/credentials
